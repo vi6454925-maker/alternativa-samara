@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Школа «Альтернатива»: развилка, которая складывается в букву А</title>
+  <circle cx="512" cy="512" r="512" fill="#0B1C1F"/>
+  <circle cx="512" cy="512" r="452" fill="none" stroke="#19363B" stroke-width="10"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(512 528) scale(10.4) translate(-34 -33)">
+    <path d="M15 55 L32 10" stroke="#53676A" stroke-width="6.5"/>
+    <path d="M32 10 C 37 24, 43 35, 46.5 51" stroke="#FF8C42" stroke-width="6.5"/>
+    <path d="M39 46.5 L46.8 54.5 L53.5 45" stroke="#FF8C42" stroke-width="6.5"/>
+    <path d="M22.5 37 H 40" stroke="#5CC8C0" stroke-width="5"/>
+  </g>
+</svg>
